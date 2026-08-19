@@ -1,5 +1,5 @@
-# mapa-da-dengue
- Mapa da Dengue desenvolvido utilizando Python, Django, SQLite e Leaflet.js
+# Mapa da Dengue
+Mapa da Dengue desenvolvido utilizando Python, Django, SQLite e Leaflet.js
  
 ## Passo a passo do Desenvolvimento:
 ### Configuração do Ambiente
