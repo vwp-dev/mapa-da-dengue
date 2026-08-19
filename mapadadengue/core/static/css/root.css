@@ -1,0 +1,67 @@
+:root {
+    --primary-bg-color: #FDFFFC;
+    --secondary-bg-color: #f8f9fa;
+    --text-color-light: #FDFFFC;
+    --text-color-dark: #1E1E1E;
+    --color-type-focus: #4b23ff;
+    --color-type-suspected-case: #d68000;
+    --color-type-confirmed-case: #f44336;
+    font-family: "Nunito", sans-serif;
+}
+
+body, html { 
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: var(--primary-bg-color); 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    position: relative;
+    z-index: 401;
+    height: 60px;
+    background: var(--secondary-bg-color);
+    color: var(--text-color-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 18px;
+    box-shadow: 0 1px 8px rgba(30, 30, 30, 0.4);
+}
+
+.header__brand {
+    height: 100%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#container { 
+    display: flex; 
+    height: calc(100vh - 60px);
+}
+
+#sidebar {
+    width: 300px;
+    background: var(--primary-bg-color);
+    border-right: 1px solid #ddd;
+    padding: 12px 18px;
+    overflow-y: auto; 
+}
+
+#sidebar h2 {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#sidebar h2 i, #sidebar h2 svg {
+    margin-right: 6px;
+}

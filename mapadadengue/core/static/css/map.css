@@ -1,0 +1,44 @@
+#map {
+    flex: 1;
+    height: 100%; 
+}
+
+.card-spot {
+    background: var(--secondary-bg-color);
+    border-left: 5px solid #1E1E1E;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.card-spot--type-focus {
+    border-left-color: var(--color-type-focus);
+}
+
+.card-spot--type-suspected-case {
+    border-left-color: var(--color-type-suspected-case);
+}
+
+.card-spot--type-confirmed-case {
+    border-left-color: var(--color-type-confirmed-case);
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: white;
+    font-weight: bold;
+}
+
+.card-spot--type-focus .badge {
+    background: var(--color-type-focus);
+}
+
+.card-spot--type-suspected-case .badge {
+    background: var(--color-type-suspected-case);
+}
+
+.card-spot--type-confirmed-case .badge {
+    background: var(--color-type-confirmed-case);
+}
